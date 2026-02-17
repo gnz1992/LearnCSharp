@@ -1,0 +1,15 @@
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/bin/Debug/net10.0/Project01_StudentGradeManager
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/bin/Debug/net10.0/Project01_StudentGradeManager.deps.json
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/bin/Debug/net10.0/Project01_StudentGradeManager.runtimeconfig.json
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/bin/Debug/net10.0/Project01_StudentGradeManager.dll
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/bin/Debug/net10.0/Project01_StudentGradeManager.pdb
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.AssemblyInfoInputs.cache
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.AssemblyInfo.cs
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.csproj.CoreCompileInputs.cache
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.sourcelink.json
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.dll
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/refint/Project01_StudentGradeManager.dll
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.pdb
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/Project01_StudentGradeManager.genruntimeconfig.cache
+/workspaces/LearnCSharp/Projects/Project01_StudentGradeManager/obj/Debug/net10.0/ref/Project01_StudentGradeManager.dll

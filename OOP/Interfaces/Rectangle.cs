@@ -39,5 +39,10 @@ public class Rectangle : IShape, IResizable
         Console.WriteLine($"Rectangle scaled by {factor}x. New: {_width:F2} x {_height:F2}");
     }
 
+    public void PrintInfo()
+    {
+        Console.WriteLine($"Shape: {Name}, Area: {Area:F2}, Perimeter: {Perimeter:F2}");
+    }
+
     public override string ToString() => $"Rectangle({_width:F2} x {_height:F2})";
 }

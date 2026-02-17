@@ -1,0 +1,5 @@
+/workspaces/LearnCSharp/obj/Debug/net8.0/LearnCSharp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LearnCSharp/obj/Debug/net8.0/LearnCSharp.AssemblyInfoInputs.cache
+/workspaces/LearnCSharp/obj/Debug/net8.0/LearnCSharp.AssemblyInfo.cs
+/workspaces/LearnCSharp/obj/Debug/net8.0/LearnCSharp.csproj.CoreCompileInputs.cache
+/workspaces/LearnCSharp/obj/Debug/net8.0/LearnCSharp.sourcelink.json

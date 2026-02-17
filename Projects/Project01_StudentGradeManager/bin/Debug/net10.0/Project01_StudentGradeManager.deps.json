@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Project01_StudentGradeManager/1.0.0": {
+        "runtime": {
+          "Project01_StudentGradeManager.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Project01_StudentGradeManager/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
