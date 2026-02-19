@@ -1,0 +1,15 @@
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/bin/Debug/net10.0/Project02_LibraryBookSystem
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/bin/Debug/net10.0/Project02_LibraryBookSystem.deps.json
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/bin/Debug/net10.0/Project02_LibraryBookSystem.runtimeconfig.json
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/bin/Debug/net10.0/Project02_LibraryBookSystem.dll
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/bin/Debug/net10.0/Project02_LibraryBookSystem.pdb
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.AssemblyInfoInputs.cache
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.AssemblyInfo.cs
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.csproj.CoreCompileInputs.cache
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.sourcelink.json
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.dll
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/refint/Project02_LibraryBookSystem.dll
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.pdb
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/Project02_LibraryBookSystem.genruntimeconfig.cache
+/workspaces/LearnCSharp/Projects/Project02_LibraryBookSystem/obj/Debug/net10.0/ref/Project02_LibraryBookSystem.dll

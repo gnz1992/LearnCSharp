@@ -1,0 +1,15 @@
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/bin/Debug/net10.0/Project03_ZooManagementSystem
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/bin/Debug/net10.0/Project03_ZooManagementSystem.deps.json
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/bin/Debug/net10.0/Project03_ZooManagementSystem.runtimeconfig.json
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/bin/Debug/net10.0/Project03_ZooManagementSystem.dll
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/bin/Debug/net10.0/Project03_ZooManagementSystem.pdb
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.AssemblyInfoInputs.cache
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.AssemblyInfo.cs
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.csproj.CoreCompileInputs.cache
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.sourcelink.json
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.dll
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/refint/Project03_ZooManagementSystem.dll
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.pdb
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/Project03_ZooManagementSystem.genruntimeconfig.cache
+/workspaces/LearnCSharp/Projects/Project03_ZooManagementSystem/obj/Debug/net10.0/ref/Project03_ZooManagementSystem.dll
